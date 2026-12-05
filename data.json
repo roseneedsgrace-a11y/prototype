@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T05:40:11.078Z",
-  "date": "Friday, December 4",
+  "generated": "2026-12-05T06:40:11.659Z",
+  "date": "Saturday, December 5",
   "config": {
     "headerText": "Thus Far the Lord Has Helped Us",
     "headerColor": "#741b47"
@@ -9,27 +9,27 @@
     {
       "name": "Brent",
       "palette": "boy",
-      "currentWeek": 18
+      "currentWeek": 19
     },
     {
       "name": "Emily",
       "palette": "female",
-      "currentWeek": 18
+      "currentWeek": 19
     },
     {
       "name": "Grace",
       "palette": "outdoorsy",
-      "currentWeek": 18
+      "currentWeek": 19
     },
     {
       "name": "Joey",
       "palette": "boy",
-      "currentWeek": 18
+      "currentWeek": 19
     },
     {
       "name": "Sharon",
       "palette": "bookish",
-      "currentWeek": 18
+      "currentWeek": 19
     },
     {
       "name": "Tim",
@@ -45,67 +45,12 @@
         "secondary": "#4682B4",
         "bg": "#F0F8FF"
       },
-      "weekNum": 18,
+      "weekNum": 19,
       "grid": [
         {
           "subject": "Bible",
           "curriculum": "Old Testament",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "OT: L10 #1",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Bible-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "OT: L10 #2",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Bible-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Bible-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Bible-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Bible-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -215,6 +160,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Brent-W19-Bible-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "OT: L14 #1",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Bible-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "OT: L14 #2",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Bible-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "OT: L15 #1",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Bible-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Chap. from Seeing w/ New Eyes",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Bible-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "Write 5 key details from the chapter.",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Bible-Fri"
             }
           ]
         },
@@ -222,61 +222,6 @@
           "subject": "History",
           "curriculum": "American on 🧭",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "🧭 12.3",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-History-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Catch-Up Day",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-History-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-History-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-History-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-History-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -386,6 +331,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Brent-W19-History-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "🧭 14.1",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-History-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "🧭 14.2",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-History-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "🧭 14.3",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-History-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "🧭 14.4",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-History-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-History-Fri"
             }
           ]
         },
@@ -393,61 +393,6 @@
           "subject": "Foreign Language",
           "curriculum": "Latin 1 🧭",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Foreign Language-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Foreign Language-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Foreign Language-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Foreign Language-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Foreign Language-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -557,6 +502,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Brent-W19-Foreign Language-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Lesson 17",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Foreign Language-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Lesson 17",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Foreign Language-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Lesson 17",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Foreign Language-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Foreign Language-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Foreign Language-Fri"
             }
           ]
         },
@@ -564,61 +564,6 @@
           "subject": "Physical Training",
           "curriculum": "P.T.",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "5 sets: 🔲 \n5 pushups, 10 sit-ups, 2 pull-ups, 5 curls",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Physical Training-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "5 sets: 🔲 \n5 pushups, 10 sit-ups, 2 pull-ups, 5 curls",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Physical Training-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "5 sets: 🔲 \n5 pushups, 10 sit-ups, 2 pull-ups, 5 curls",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Physical Training-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "5 sets: 🔲 \n5 pushups, 10 sit-ups, 2 pull-ups, 5 curls",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Physical Training-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "5 sets: 🔲 \n5 pushups, 10 sit-ups, 2 pull-ups, 5 curls",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Physical Training-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -728,6 +673,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Brent-W19-Physical Training-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "5 sets: 🔲 \n5 pushups, 10 sit-ups, 2 pull-ups, 5 curls",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Physical Training-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "5 sets: 🔲 \n5 pushups, 10 sit-ups, 2 pull-ups, 5 curls",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Physical Training-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "5 sets: 🔲 \n5 pushups, 10 sit-ups, 2 pull-ups, 5 curls",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Physical Training-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "5 sets: 🔲 \n5 pushups, 10 sit-ups, 2 pull-ups, 5 curls",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Physical Training-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "5 sets: 🔲 \n5 pushups, 10 sit-ups, 2 pull-ups, 5 curls",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Physical Training-Fri"
             }
           ]
         },
@@ -735,61 +735,6 @@
           "subject": "Science",
           "curriculum": "Biology 🧭",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Science-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Science-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Science-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Science-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Science-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -899,6 +844,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Brent-W19-Science-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Chapter 11.2",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Science-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Chapter 11.3",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Science-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Chapter 11.4",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Science-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Science-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Science-Fri"
             }
           ]
         },
@@ -906,61 +906,6 @@
           "subject": "Math",
           "curriculum": "Schormann – Algebra 2",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Math-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Math-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Math-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Math-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Math-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -1070,6 +1015,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Brent-W19-Math-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Lesson 56",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Math-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Lesson 57",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Math-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Lesson 58",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Math-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Quiz 17",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Math-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Math-Fri"
             }
           ]
         },
@@ -1077,61 +1077,6 @@
           "subject": "Citizenship",
           "curriculum": "Logic (1st)\nEconomics🧭/Hills (2nd)",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Citizenship-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Citizenship-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Citizenship-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Citizenship-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Brent-W17-Citizenship-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -1241,6 +1186,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Brent-W19-Citizenship-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Lesson 3 Lecture",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Citizenship-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Lesson Reading",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Citizenship-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Lesson Quiz",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Citizenship-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Short Answer & Discussion Questions",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Citizenship-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "Short Answer",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Brent-W20-Citizenship-Fri"
             }
           ]
         }
@@ -1253,67 +1253,12 @@
         "secondary": "#87CEEB",
         "bg": "#F0F8FF"
       },
-      "weekNum": 18,
+      "weekNum": 19,
       "grid": [
         {
           "subject": "Bible",
           "curriculum": "Join Ezra when possible",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "Catechism Catch-Up",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Bible-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Catechism Catch-Up",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Bible-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Bible-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "The Ology, BIble Reading, Catechism Q17",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Bible-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Bible-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -1423,6 +1368,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Emily-W19-Bible-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "The Ology, BIble Reading, Catechism Q20",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Bible-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "The Ology, BIble Reading, Catechism Q20",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Bible-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "The Ology, BIble Reading, Catechism Q20",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Bible-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "The Ology, BIble Reading, Catechism Q20",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Bible-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "The Ology, BIble Reading, Catechism Q20",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Bible-Fri"
             }
           ]
         },
@@ -1430,61 +1430,6 @@
           "subject": "Saxon Math",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "Lesson 61",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Saxon Math-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Lesson 62",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Saxon Math-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Saxon Math-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Saxon Math-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Saxon Math-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -1594,6 +1539,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Emily-W19-Saxon Math-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Lesson 70",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Saxon Math-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Assessment (after Lesson 70)",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Saxon Math-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Lesson 71",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Saxon Math-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Lesson 72",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Saxon Math-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Saxon Math-Fri"
             }
           ]
         },
@@ -1601,61 +1601,6 @@
           "subject": "History",
           "curriculum": "Pages of History Reading",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-History-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-History-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-History-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-History-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-History-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -1765,6 +1710,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Emily-W19-History-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Read Vol. 1, Ch. 17, pp. 384-389 (finishes Ch. 17, starts Ch. 18)",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-History-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Read Vol. 1, Ch. 18, pp. 390-395",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-History-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Read Vol. 1, Ch. 18, pp. 396-400",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-History-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Read Vol. 1, Ch. 18, pp. 401-405",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-History-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-History-Fri"
             }
           ]
         },
@@ -1772,61 +1772,6 @@
           "subject": "Vocabulary Expansion",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Vocabulary Expansion-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Vocabulary Expansion-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Vocabulary Expansion-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Vocabulary Expansion-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Vocabulary Expansion-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -1936,6 +1881,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Emily-W19-Vocabulary Expansion-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Video 18: Head Words – Day 1: Watch Word Up! Video - Focus: Caput (Latin for head) & Kephale (Greek for head)",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Vocabulary Expansion-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Day 2: Review & Write - Vocabulary Words: captain, capital, decapitate, cephalopod, encephalitis",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Vocabulary Expansion-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Day 3: Game Day! - Play a game on TurtleDiary",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Vocabulary Expansion-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Day 4: Writing Assignment - Write a story about a ship captain who discovers a giant cephalopod (like an octopus or squid).",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Vocabulary Expansion-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Vocabulary Expansion-Fri"
             }
           ]
         },
@@ -1943,61 +1943,6 @@
           "subject": "Literature",
           "curriculum": "Narnia & Christian Heroes",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Literature-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Literature-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Literature-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Literature-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Literature-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -2107,6 +2052,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Emily-W19-Literature-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Read Chap. from Christian Heroes book.",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Literature-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Read Chap. from Christian Heroes book.",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Literature-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Read Chapter 2: What Lucy Found There",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Literature-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Discuss chapter w/mom and Narnia book",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Literature-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Literature-Fri"
             }
           ]
         },
@@ -2114,61 +2114,6 @@
           "subject": "Grammar",
           "curriculum": "(Shurley Eng. Lev. 2)",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "Lesson Jingles EACH day. Complete Ch. 10, Lesson 2",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Grammar-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Lesson Jingles EACH day. Complete Ch. 10, Lesson 3 & Lesson 4",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Grammar-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "CellImage",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Grammar-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Grammar-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Grammar-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -2278,6 +2223,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Emily-W19-Grammar-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Lesson Jingles EACH day. Complete Ch. 11, Lesson 7",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Grammar-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "CellImage",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Grammar-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Lesson Jingles EACH day. Complete Ch. 12, Lesson 1",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Grammar-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Lesson Jingles EACH day. Complete Ch. 12, Lesson 2",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Grammar-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "Lesson Jingles EACH day. Complete Ch. 12, Lesson 3",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Grammar-Fri"
             }
           ]
         },
@@ -2285,61 +2285,6 @@
           "subject": "Handwriting",
           "curriculum": "(Good and Beautiful)",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Handwriting-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Handwriting-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Handwriting-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Handwriting-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Emily-W17-Handwriting-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -2449,6 +2394,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Emily-W19-Handwriting-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Complete p. 54",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Handwriting-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Complete p. 55",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Handwriting-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Complete p. 56",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Handwriting-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Handwriting-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Emily-W20-Handwriting-Fri"
             }
           ]
         }
@@ -2461,67 +2461,12 @@
         "secondary": "#C17F3A",
         "bg": "#F5F5EE"
       },
-      "weekNum": 18,
+      "weekNum": 19,
       "grid": [
         {
           "subject": "Bible",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "Catechism Catch-up",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Bible-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Catechism Catch-up",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Bible-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "Catechism Catch-up",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Bible-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Bible-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Bible-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -2631,6 +2576,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Grace-W19-Bible-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "The Ology, BIble Reading, Catechism Q18",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Bible-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "The Ology, BIble Reading, Catechism Q18",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Bible-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "The Ology, BIble Reading, Catechism Q18",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Bible-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "The Ology, BIble Reading, Catechism Q18",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Bible-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "The Ology, BIble Reading, Catechism Q18",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Bible-Fri"
             }
           ]
         },
@@ -2638,61 +2638,6 @@
           "subject": "Mammoth Math",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "Elapsed Time 3, pp. 164-165",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Mammoth Math-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Mammoth Math-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Mammoth Math-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Mammoth Math-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Mammoth Math-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -2802,6 +2747,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Grace-W19-Mammoth Math-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Feet, Yards and Miles, pp. 183-184",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Mammoth Math-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Metric Units for Measuring Length, pp. 185-186",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Mammoth Math-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Metric Units for Measuring Length, p. 187",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Mammoth Math-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Customary Units of Weight, pp. 188-189",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Mammoth Math-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Mammoth Math-Fri"
             }
           ]
         },
@@ -2809,61 +2809,6 @@
           "subject": "History",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-History-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-History-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-History-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-History-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-History-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -2973,6 +2918,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Grace-W19-History-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Read Story 51",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-History-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Read Story 52",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-History-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Read Story 53",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-History-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Tell mom and Tabitha what you learned.",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-History-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-History-Fri"
             }
           ]
         },
@@ -2980,61 +2980,6 @@
           "subject": "Music",
           "curriculum": "listen & practice each day",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Music-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Music-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Music-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Music-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Music-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -3144,6 +3089,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Grace-W19-Music-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Joy to the World (p. 88) - Activity",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Music-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Joy to the World (p. 88) - Practice",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Music-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Oh, for a Thousand Tongues to Sing (p. 94) - The Story & Hymn Study & Bible Lesson",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Music-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Oh, for a Thousand Tongues to Sing (p. 94) - Copywork & Practice",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Music-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "CellImage",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Music-Fri"
             }
           ]
         },
@@ -3151,61 +3151,6 @@
           "subject": "Literature",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Literature-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Literature-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Literature-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Literature-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Literature-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -3315,6 +3260,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Grace-W19-Literature-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Read Chap. from Christian Heroes book.",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Literature-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Read Chap. from Christian Heroes book.",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Literature-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Read Chapter 4: Turkish Delight",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Literature-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Discuss chapter w/mom and Narnia book",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Literature-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Literature-Fri"
             }
           ]
         },
@@ -3322,61 +3322,6 @@
           "subject": "Reading & Grammar",
           "curriculum": "User: thronesAfire\nPwd: Tremor",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Reading & Grammar-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Reading & Grammar-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Reading & Grammar-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Reading & Grammar-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Reading & Grammar-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -3486,6 +3431,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Grace-W19-Reading & Grammar-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Chapter 7, Lessons 6–7",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Reading & Grammar-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Chapter 7, Lessons 8–9",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Reading & Grammar-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Chapter 7, Lessons 10–11",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Reading & Grammar-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Chapter 8, Lesson 1",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Reading & Grammar-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Reading & Grammar-Fri"
             }
           ]
         },
@@ -3493,61 +3493,6 @@
           "subject": "Writing & Rhetoric",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Writing & Rhetoric-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Writing & Rhetoric-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Writing & Rhetoric-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "Winter Break / Flex Week:** (No school)",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Writing & Rhetoric-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Writing & Rhetoric-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -3657,6 +3602,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Grace-W19-Writing & Rhetoric-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "W&R pgs 101-103",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Writing & Rhetoric-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "<-- This may take all week.",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Writing & Rhetoric-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Writing & Rhetoric-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Writing & Rhetoric-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Writing & Rhetoric-Fri"
             }
           ]
         },
@@ -3664,61 +3664,6 @@
           "subject": "Handwriting",
           "curriculum": "Good & Beautiful",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Handwriting-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Handwriting-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Handwriting-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Handwriting-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Grace-W17-Handwriting-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -3828,6 +3773,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Grace-W19-Handwriting-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Level 4, p. 6",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Handwriting-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Level 4, pp. 7-8",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Handwriting-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Level 4, p. 9",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Handwriting-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Level 4, pp. 10-11",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Handwriting-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "Level 4, p. 12",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Grace-W20-Handwriting-Fri"
             }
           ]
         }
@@ -3840,67 +3840,12 @@
         "secondary": "#4682B4",
         "bg": "#F0F8FF"
       },
-      "weekNum": 18,
+      "weekNum": 19,
       "grid": [
         {
           "subject": "Bible",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "Bible Reading",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Bible-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Bible Reading",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Bible-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "Bible Reading",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Bible-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "Bible Reading",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Bible-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "Bible Reading",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Bible-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -4010,6 +3955,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Joey-W19-Bible-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "The Ology\nProv. Lesson\nBible Reading",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Bible-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "The Ology\nProv. Lesson\nBible Reading",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Bible-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "The Ology\nProv. Lesson\nBible Reading",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Bible-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "The Ology\nProv. Lesson\nBible Reading",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Bible-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "The Ology\nProv. Lesson\nBible Reading",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Bible-Fri"
             }
           ]
         },
@@ -4017,61 +4017,6 @@
           "subject": "Hillsdale History",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "Western Heritage #7",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Hillsdale History-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Western Heritage #8",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Hillsdale History-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Hillsdale History-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "Thanksgiving Break (3 Days) 🦃",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Hillsdale History-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Hillsdale History-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -4181,6 +4126,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Joey-W19-Hillsdale History-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Winston Churchill & Statemanship #1",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Hillsdale History-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Winston Churchill & Statemanship #2",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Hillsdale History-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Winston Churchill & Statemanship #3",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Hillsdale History-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Hillsdale History-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Hillsdale History-Fri"
             }
           ]
         },
@@ -4188,61 +4188,6 @@
           "subject": "Creation Science",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Creation Science-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Creation Science-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Creation Science-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "Thanksgiving Break (3 Days) 🦃",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Creation Science-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Creation Science-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -4352,6 +4297,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Joey-W19-Creation Science-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "The Age of Things (Radiosotope Dating), Lessons 6 & 7",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Creation Science-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "The Age of Things (Radiosotope Dating), Quiz",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Creation Science-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Natural History of the Earth, Lessons 1 & 2",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Creation Science-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Natural History of the Earth, Lessons 3 & 4",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Creation Science-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Creation Science-Fri"
             }
           ]
         },
@@ -4359,61 +4359,6 @@
           "subject": "Algebra 1",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "Shormann Math\nLesson 52 Practice Set",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Algebra 1-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Shormann Math\nLesson 53 Practice Set",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Algebra 1-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Algebra 1-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "Thanksgiving Break (3 Days) 🦃",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Algebra 1-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Algebra 1-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -4523,6 +4468,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Joey-W19-Algebra 1-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Shormann Math\nLesson 62 Practice Set",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Algebra 1-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Shormann Math\nWeek 18 Quiz",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Algebra 1-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Shormann Math\nLesson 63 Practice Set",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Algebra 1-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Shormann Math\nLesson 64 Practice Set",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Algebra 1-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "Shormann Math\nLesson 65 Practice Set",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Algebra 1-Fri"
             }
           ]
         },
@@ -4530,61 +4530,6 @@
           "subject": "Middle School Literature",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Middle School Literature-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Middle School Literature-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Middle School Literature-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "Thanksgiving Break (3 Days) 🦃",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Middle School Literature-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Middle School Literature-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -4694,6 +4639,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Joey-W19-Middle School Literature-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Assignment",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Middle School Literature-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Assignment",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Middle School Literature-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Middle School Literature-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Middle School Literature-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Middle School Literature-Fri"
             }
           ]
         },
@@ -4701,61 +4701,6 @@
           "subject": "Latin 1",
           "curriculum": "🧭/Logic",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Latin 1-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Latin 1-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Latin 1-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "Thanksgiving Break (3 Days) 🦃",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Latin 1-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Latin 1-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -4865,6 +4810,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Joey-W19-Latin 1-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Sherlock Holmes Cunundrum",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Latin 1-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Sherlock Holmes Cunundrum",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Latin 1-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Sherlock Holmes Cunundrum",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Latin 1-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Latin 1-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Latin 1-Fri"
             }
           ]
         },
@@ -4872,61 +4872,6 @@
           "subject": "Electives",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Electives-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Electives-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Electives-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "Thanksgiving Break (3 Days) 🦃",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Electives-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Electives-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -5036,6 +4981,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Joey-W19-Electives-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Discussion + Reading (Two Steps)",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Electives-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Self-Assessment: Record your score",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Electives-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Electives-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Electives-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Electives-Fri"
             }
           ]
         },
@@ -5043,61 +5043,6 @@
           "subject": "Music",
           "curriculum": "listen & practice each day",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "Joy to the World (p. 88) - Bible Lesson & Practice",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Music-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Joy to the World (p. 88) - Copywork & Music Theory",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Music-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "CellImage",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Music-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Music-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Joey-W17-Music-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -5207,6 +5152,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Joey-W19-Music-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Tis So Sweet to Trust in Jesus (p. 100) - Copywork & Music Theory",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Music-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Tis So Sweet to Trust in Jesus (p. 100) - Activity",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Music-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Tis So Sweet to Trust in Jesus (p. 100) - Practice",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Music-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Turn Your Eyes Upon Jesus (p. 106) - The Story & Hymn Study & Bible Lesson",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Music-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "CellImage",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Joey-W20-Music-Fri"
             }
           ]
         }
@@ -5219,67 +5219,12 @@
         "secondary": "#2E8B8B",
         "bg": "#FDFAF5"
       },
-      "weekNum": 18,
+      "weekNum": 19,
       "grid": [
         {
           "subject": "Bible",
           "curriculum": "Old Testament 🧭",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "Chapt. from Seeing w/ New Eyes",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Bible-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Chapt. from Seeing w/ New Eyes",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Bible-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "Catch-Up Day",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Bible-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Bible-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Bible-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -5389,6 +5334,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Sharon-W19-Bible-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "OT: L19 #1",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Bible-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "OT: L19 #2",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Bible-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "OT: L19 #3",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Bible-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Chap from How People Change, Bible Journaling",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Bible-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Bible-Fri"
             }
           ]
         },
@@ -5396,61 +5396,6 @@
           "subject": "Health",
           "curriculum": "Forms 1-4",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "P2 L6 #1-2",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Health-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "P2 L6 #3",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Health-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Health-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Health-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Health-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -5560,6 +5505,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Sharon-W19-Health-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "P2 L7 #6",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Health-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "P2 L7 #7 & Quiz",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Health-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "P2 L8 #1-2",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Health-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "P2 L8 #3",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Health-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Health-Fri"
             }
           ]
         },
@@ -5567,61 +5567,6 @@
           "subject": "History of Ideas",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "Leibniz & Pascal Step #5",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-History of Ideas-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Leibniz & Pascal Step #6",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-History of Ideas-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-History of Ideas-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-History of Ideas-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-History of Ideas-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -5731,6 +5676,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Sharon-W19-History of Ideas-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Locke Step #6",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-History of Ideas-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Locke Step #7",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-History of Ideas-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Locke Step #8",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-History of Ideas-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Quiz",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-History of Ideas-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-History of Ideas-Fri"
             }
           ]
         },
@@ -5738,61 +5738,6 @@
           "subject": "Anatomy",
           "curriculum": "& Physiology",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "☐ Wksht 32 (TG)\n ☐ Color ABC 266-267",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Anatomy-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "☐ Read WHB pg 178-181\n ☐ Wksht 33",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Anatomy-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Anatomy-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Anatomy-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Anatomy-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -5902,6 +5847,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Sharon-W19-Anatomy-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "☐ Wksht 38",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Anatomy-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "☐ Review Day\n ☐ Study for Unit 2:Quiz 2",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Anatomy-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "☐  Take Unit 2: Quiz 2",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Anatomy-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "☐ Study for Test 2",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Anatomy-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Anatomy-Fri"
             }
           ]
         },
@@ -5909,61 +5909,6 @@
           "subject": "Math",
           "curriculum": "Calculus for Everyone",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "Chap 13 #2 (Part 1)",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Math-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Chap 13 #2 (Part 2)",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Math-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Math-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Math-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Math-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -6073,6 +6018,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Sharon-W19-Math-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Chap 15 #1 (Part 2)",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Math-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Chap 15 #2 (Part 1)",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Math-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Chap 15 #2 (Part 2)",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Math-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Chap 15 #3",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Math-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Math-Fri"
             }
           ]
         },
@@ -6080,61 +6080,6 @@
           "subject": "English",
           "curriculum": "/Lit",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "(Fiction 1) Pickwick Papers Chap 1-2 & Day 1\nGoP Lesson 28 - Spacial Poetry",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-English-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Pickwick Papers Chap 3-4\nGoP Lesson 29 - Spacial Imitation",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-English-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-English-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-English-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-English-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -6244,6 +6189,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Sharon-W19-English-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Pickwick Papers Chap 21-22 & Day 7\nGoP Final Project Work Day",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-English-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Pickwick Papers Chap 23-24 & Day 8\nGoP Final Project Presentations",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-English-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Pickwick Papers Chap 25-26 & Day 9",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-English-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-English-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-English-Fri"
             }
           ]
         },
@@ -6251,61 +6251,6 @@
           "subject": "Financial Literacy",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "Lesson 6.7 Project",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Financial Literacy-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Lesson 6.7 Project",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Financial Literacy-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "Lesson 6.7 Project",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Financial Literacy-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Financial Literacy-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Financial Literacy-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -6415,6 +6360,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Sharon-W19-Financial Literacy-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "Lesson 8.1",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Financial Literacy-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "Lesson 8.2",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Financial Literacy-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "Lesson 8.3",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Financial Literacy-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "Lesson 8.4",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Financial Literacy-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Financial Literacy-Fri"
             }
           ]
         },
@@ -6422,61 +6422,6 @@
           "subject": "Writing",
           "curriculum": "",
           "tasks": [
-            {
-              "day": "Sat",
-              "date": "11/21",
-              "rawDate": 1795240800000,
-              "week": 17,
-              "task": "Organize research",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Writing-Sat"
-            },
-            {
-              "day": "Tue",
-              "date": "11/24",
-              "rawDate": 1795500000000,
-              "week": 17,
-              "task": "Fine tune organization",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Writing-Tue"
-            },
-            {
-              "day": "Wed",
-              "date": "11/25",
-              "rawDate": 1795586400000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Writing-Wed"
-            },
-            {
-              "day": "Thu",
-              "date": "11/26",
-              "rawDate": 1795672800000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Writing-Thu"
-            },
-            {
-              "day": "Fri",
-              "date": "11/27",
-              "rawDate": 1795759200000,
-              "week": 17,
-              "task": "",
-              "imageUrl": null,
-              "linkUrl": null,
-              "done": false,
-              "id": "Sharon-W17-Writing-Fri"
-            },
             {
               "day": "Sat",
               "date": "11/28",
@@ -6586,6 +6531,61 @@
               "linkUrl": null,
               "done": false,
               "id": "Sharon-W19-Writing-Fri"
+            },
+            {
+              "day": "Sat",
+              "date": "12/12",
+              "rawDate": 1797055200000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Writing-Sat"
+            },
+            {
+              "day": "Tue",
+              "date": "12/15",
+              "rawDate": 1797314400000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Writing-Tue"
+            },
+            {
+              "day": "Wed",
+              "date": "12/16",
+              "rawDate": 1797400800000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Writing-Wed"
+            },
+            {
+              "day": "Thu",
+              "date": "12/17",
+              "rawDate": 1797487200000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Writing-Thu"
+            },
+            {
+              "day": "Fri",
+              "date": "12/18",
+              "rawDate": 1797573600000,
+              "week": 20,
+              "task": "",
+              "imageUrl": null,
+              "linkUrl": null,
+              "done": false,
+              "id": "Sharon-W20-Writing-Fri"
             }
           ]
         }
